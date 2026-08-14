@@ -1,36 +1,17 @@
 <div align="center">
 
-<!-- Modern Minimalist Typing Header -->
-<a href="https://myradow-bahram-portfolio.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com/?lines=Hello%2C+I'm+Bahram+Myradow+👋;JavaScript+Fullstack+Engineer;React+Native+%26+AI+Developer&font=Fira+Code&weight=700&size=28&subtitles=&center=true&width=700&height=70&color=61AFEF&vCenter=true" alt="Header Typing SVG" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,100:2c5364&height=200&section=header&text=Bahram%20Myradow&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=JavaScript%20Fullstack%20Engineer%20%7C%20React%20Native%20Developer&descAlignY=58&descSize=18" width="100%"/>
 
-<p align="center">
-  <b>Building Scalable Web, Mobile Apps & AI-driven Systems</b>
-</p>
-
-<!-- Minimalist Social & Contact Badges -->
-<a href="https://myradow-bahram-portfolio.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-101010?style=flat-square&logo=vercel&logoColor=white" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/bahram-myradow-15b295353/">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://t.me/BahramFullstack">
-  <img src="https://img.shields.io/badge/Telegram-24A1DE?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"/>
-</a>
-<a href="mailto:yardam034@gmail.com">
-  <img src="https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
-</a>
-
-<br><br>
-
-<!-- Arassa Arhitektor Çyzgy Separator -->
-<img src="https://user-images.githubusercontent.com/73097560/115834477-db036000-a425-11eb-892c-1768b5a0340b.gif" width="100%" />
+<a href="https://myradow-bahram-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-2c5364?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/bahram-myradow-15b295353/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://t.me/BahramFullstack"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
+<a href="mailto:yardam034@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 
 </div>
 
 <br>
+
+<details open>
 <summary><h2>👨🏻‍💻 About Me</h2></summary>
 <br>
 
