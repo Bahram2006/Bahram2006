@@ -12,23 +12,24 @@
 <br>
 
 <details open>
-<summary><h2>👨🏻‍💻 About me</h2></summary>
+<summary><h2>👨🏻‍💻 About Me</h2></summary>
 <br>
 
 <table>
 <tr>
 <td width="65%" valign="top">
 
-### Salam, men Bahram 👋
+### Hi there, I'm Bahram 👋
 
-**Fullstack JavaScript Engineer & React Native Developer · Türkmenistan**
+**Fullstack JavaScript Engineer & React Native Mobile Developer**
 
-- 🚀 Ýokary öndürijilikli we masштablanyp bilýän **Fullstack** sistemalary (Frontend → Backend → Mobile) end-to-end gurmak boýunça tejribeli.
-- 📱 **React Native & Expo** arkaly production-ready, köp platformaly mobil goşundylar döretmek.
-- 🏗️ Arassa arhitektura, ýeňil saklap bolýan kod (clean & maintainable code) we best practice'leri ileri tutýaryn.
-- 🔍 Performans optimizasiýasy, scalable API dizaýny we maglumat bazasy modelirlemesi boýunça çuňňur gyzyklanma.
-- 🌍 Freelance hökmünde dürli halkara müşderiler bilen işläp, real-world meseleleri çözýärin.
-- 🤝 Açyk çeşme (Open Source) taslamalaryna goşant goşmaga we Türkmen dilli developer jemgyýetini ösdürmäge çalyşýaryn.
+- 🚀 Experienced in building high-performance, scalable **Fullstack systems** (Frontend → Backend → Mobile) end-to-end.
+- 📱 Engineering production-ready, cross-platform mobile applications using **React Native & Expo**.
+- 🤖 Passionate about **AI integration**, LLM orchestration, Agentic systems, and Telegram Mini Apps / Bots.
+- 🏗️ Committed to clean architecture, maintainable codebases, strict typing, and industry best practices.
+- 🔍 Deep interest in performance optimization, scalable REST API design, and efficient database modeling.
+- 🌍 Collaborating with global clients as a freelancer to solve real-world technical challenges.
+- 🤝 Actively contributing to open-source projects and fostering the tech developer community.
 
 </td>
 <td width="35%" align="center">
@@ -37,7 +38,7 @@
 
 <br>
 
-<img src="https://readme-typing-svg.demolab.com/?lines=Clean+Code;Scalable+Systems;React+Native;Fullstack+JS&font=Fira+Code&center=true&width=380&height=40&color=58A6FF&vCenter=true&size=18" />
+<img src="https://readme-typing-svg.demolab.com/?lines=Clean+Architecture;Scalable+Systems;React+Native+%26+Expo;LLM+%26+Agentic+Systems&font=Fira+Code&center=true&width=380&height=40&color=58A6FF&vCenter=true&size=18" />
 
 </td>
 </tr>
@@ -45,22 +46,54 @@
 
 </details>
 
-<details>
-<summary><h2>🚀 Projects</h2></summary>
+<details open>
+<summary><h2>🚀 Featured Projects</h2></summary>
 <br>
 
-| Loýiha | Beýany | Tehnologiýalar |
+| Project | Description | Tech Stack |
 |---|---|---|
-| **Doctor App** | Doly döwreleýin lukmançylyk goşundysy | React Native, Node.js, MongoDB |
-| **Portfolio Sahypam** | Şahsy portfolio web sahypam | Next.js, Tailwind |
-| *(beýleki loýihalaryňyzy şu ýere goşup bilersiňiz)* | | |
+| **Doctor App** | Full-featured healthcare booking & telemetry application | React Native, Node.js, MongoDB |
+| **Personal Portfolio** | Modern personal developer portfolio website | Next.js, TypeScript, Tailwind CSS |
+| **Turkmen-Chinese App** | Educational app with interactive flashcards and audio features | React Native, Expo, TypeScript |
 
-📂 Ähli repozitoriýalarym üçin **Repositories** bölümine serediň.
+📂 Check out my **Repositories** tab for more open-source work and projects.
 
 </details>
 
 <details>
-<summary><h2>📊 Github Stats</h2></summary>
+<summary><h2>🛠️ Tech Stack & Tools</h2></summary>
+<br>
+
+<div align="center">
+
+**Languages & Core**
+<br>
+<img src="https://skillicons.dev/icons?i=js,ts,html,css" />
+
+<br><br>
+
+**Frontend & Mobile**
+<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,expo,tailwind" />
+
+<br><br>
+
+**Backend & AI Integration**
+<br>
+<img src="https://skillicons.dev/icons?i=nodejs,express" />
+
+<br><br>
+
+**Databases, Dev Tools & Workflows**
+<br>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,git,github,vscode,figma" />
+
+</div>
+
+</details>
+
+<details>
+<summary><h2>📊 GitHub Analytics</h2></summary>
 <br>
 <div align="center">
 
@@ -80,65 +113,20 @@
 </details>
 
 <details>
-<summary><h2>🛠️ What I Work With</h2></summary>
-<br>
-<div align="center">
-
-**Frontend**
-<br>
-<img src="https://skillicons.dev/icons?i=react,nextjs,javascript,typescript,html,css,tailwind" />
-
-**Mobile**
-<br>
-<img src="https://skillicons.dev/icons?i=react,expo" />
-
-**Backend**
-<br>
-<img src="https://skillicons.dev/icons?i=nodejs,express" />
-
-**Database & Tools**
-<br>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres,git,github,vscode,figma" />
-
-</div>
-
-</details>
-
-<details>
-<summary><h2>🏆 Certificates</h2></summary>
-<br>
-
-- 🎓 *(Sertifikatyňyzyň ady)* — beren guramasy, ýyly
-- 🎓 *(Sertifikatyňyzyň ady)* — beren guramasy, ýyly
-- 🎓 *(Sertifikatyňyzyň ady)* — beren guramasy, ýyly
-
-</details>
-
-<details>
-<summary><h2>💻 Coding Profiles</h2></summary>
+<summary><h2>💻 Problem Solving Profiles</h2></summary>
 <br>
 
 <a href="https://leetcode.com/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" /></a>
 <a href="https://www.codewars.com/"><img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=codewars&logoColor=white" /></a>
 <a href="https://www.hackerrank.com/"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" /></a>
 
-*(Hakyky profil linkleriňizi şu ýere goýuň)*
-
-</details>
-
-<details>
-<summary><h2>🎮 Half-Life 3</h2></summary>
-<br>
-
-😄 Garaşýarys... ⏳
-
 </details>
 
 <br>
 
 <div align="center">
 
-![Profile Views](https://komarev.com/ghpvc/?username=Bahram2006&color=2c5364&style=flat-square&label=Profil+Görülen)
+![Profile Views](https://komarev.com/ghpvc/?username=Bahram2006&color=2c5364&style=flat-square&label=Profile+Views)
 
 </div>
 
