@@ -63,7 +63,20 @@
 </details>
 
 <details>
-  <summary>Coding Profiles</summary>
+  <summary><b>Coding Profiles</b></summary>
+  <br>
+
+  <div align="center">
+    <img src="./coding.svg" alt="Coding Profiles Matrix" width="100%" />
+  </div>
+
+  <br>
+
+  <p align="center">
+    <sub>
+      LeetCode · Codeforces · TopCoder · CodeChef · HackerRank · HackerEarth · CodeSignal · Codewars · CodinGame · Exercism · Kaggle · GeeksforGeeks
+    </sub>
+  </p>
 
 </details>
 
