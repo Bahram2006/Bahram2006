@@ -3,7 +3,7 @@
   <br>
 
   <div align="center">
-    <img src="https://capsule-render.vercel.app/api?type=rect&color=0:090d16,50:0f172a,100:111827&height=115&section=header&text=%5B%20BAHRA%20//%20SYSTEMS%20%26%20CODE%20%5D&fontSize=26&fontColor=22d3ee&fontAlignY=42&desc=building%20resilient%20apps%20%C2%B7%20finding%20clean%20ways%20around%20limits&descAlignY=70&descSize=13&stroke=22d3ee&strokeWidth=2" width="100%" />
+    <img src="./banner.svg" alt="Bahram Myradow Banner" width="100%" />
   </div>
 
   <br>
