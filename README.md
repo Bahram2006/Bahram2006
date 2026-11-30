@@ -1,4 +1,4 @@
-<details open>
+<details>
   <summary><b>About Me</b></summary>
   <br>
 
