@@ -1,0 +1,219 @@
+<svg width="960" height="440" viewBox="0 0 960 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="960" height="440" rx="12" fill="#070B12" />
+  <rect x="1" y="1" width="958" height="438" rx="11" stroke="#1E293B" stroke-width="1.5" />
+
+  
+  <text x="24" y="28" fill="#22D3EE" font-family="monospace" font-size="12" font-weight="bold">[ ALGORITHMS &amp; PROBLEM SOLVING MATRIX ]</text>
+  <text x="936" y="28" text-anchor="end" fill="#64748B" font-family="monospace" font-size="11">12 PLATFORMS · WITH ICONS</text>
+  <line x1="24" y1="38" x2="936" y2="38" stroke="#1E293B" stroke-width="1" />
+
+  
+  
+  <g transform="translate(24, 52)">
+    <rect width="218" height="114" rx="8" fill="#0C121D" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#FFA116" />
+    <text x="16" y="23" fill="#64748B" font-family="monospace" font-size="11">01 // LC</text>
+    <rect x="148" y="12" width="56" height="18" rx="4" fill="#1C1917" stroke="#FFA116" stroke-width="0.8" />
+    <text x="176" y="24" text-anchor="middle" fill="#FFA116" font-family="monospace" font-size="9" font-weight="bold">SOON</text>
+    
+    <g transform="translate(16, 42)">
+      <rect width="26" height="26" rx="6" fill="#1E160B" stroke="#FFA116" stroke-width="1" />
+      <text x="13" y="18" text-anchor="middle" fill="#FFA116" font-family="monospace" font-size="12" font-weight="bold">&lt;/&gt;</text>
+    </g>
+    <text x="50" y="60" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="bold">LeetCode</text>
+    <text x="16" y="85" fill="#94A3B8" font-family="monospace" font-size="11">DSA &amp; interview drills</text>
+    <text x="16" y="102" fill="#475569" font-family="monospace" font-size="10">status: queued</text>
+  </g>
+
+  
+  <g transform="translate(254, 52)">
+    <rect width="218" height="114" rx="8" fill="#0C121D" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#3B82F6" />
+    <text x="16" y="23" fill="#64748B" font-family="monospace" font-size="11">02 // CF</text>
+    <rect x="148" y="12" width="56" height="18" rx="4" fill="#172554" stroke="#3B82F6" stroke-width="0.8" />
+    <text x="176" y="24" text-anchor="middle" fill="#60A5FA" font-family="monospace" font-size="9" font-weight="bold">SOON</text>
+    
+    <g transform="translate(16, 42)">
+      <rect width="26" height="26" rx="6" fill="#0E1B33" stroke="#3B82F6" stroke-width="1" />
+      <rect x="6" y="13" width="3.5" height="8" rx="1.5" fill="#3B82F6" />
+      <rect x="11.25" y="7" width="3.5" height="14" rx="1.5" fill="#60A5FA" />
+      <rect x="16.5" y="10" width="3.5" height="11" rx="1.5" fill="#93C5FD" />
+    </g>
+    <text x="50" y="60" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="bold">Codeforces</text>
+    <text x="16" y="85" fill="#94A3B8" font-family="monospace" font-size="11">Competitive rounds</text>
+    <text x="16" y="102" fill="#475569" font-family="monospace" font-size="10">status: queued</text>
+  </g>
+
+  
+  <g transform="translate(484, 52)">
+    <rect width="218" height="114" rx="8" fill="#0C121D" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#0EA5E9" />
+    <text x="16" y="23" fill="#64748B" font-family="monospace" font-size="11">03 // TC</text>
+    <rect x="148" y="12" width="56" height="18" rx="4" fill="#082F49" stroke="#0EA5E9" stroke-width="0.8" />
+    <text x="176" y="24" text-anchor="middle" fill="#38BDF8" font-family="monospace" font-size="9" font-weight="bold">SOON</text>
+    
+    <g transform="translate(16, 42)">
+      <rect width="26" height="26" rx="6" fill="#0A2233" stroke="#0EA5E9" stroke-width="1" />
+      <path d="M5 15 Q9 8 13 15 T21 15" stroke="#38BDF8" stroke-width="2" fill="none" stroke-linecap="round" />
+    </g>
+    <text x="50" y="60" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="bold">TopCoder</text>
+    <text x="16" y="85" fill="#94A3B8" font-family="monospace" font-size="11">Algorithmic challenges</text>
+    <text x="16" y="102" fill="#475569" font-family="monospace" font-size="10">status: queued</text>
+  </g>
+
+  
+  <g transform="translate(714, 52)">
+    <rect width="222" height="114" rx="8" fill="#0C121D" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#CA8A04" />
+    <text x="16" y="23" fill="#64748B" font-family="monospace" font-size="11">04 // CC</text>
+    <rect x="152" y="12" width="56" height="18" rx="4" fill="#291D0A" stroke="#CA8A04" stroke-width="0.8" />
+    <text x="180" y="24" text-anchor="middle" fill="#FACC15" font-family="monospace" font-size="9" font-weight="bold">SOON</text>
+    
+    <g transform="translate(16, 42)">
+      <rect width="26" height="26" rx="6" fill="#241A0B" stroke="#CA8A04" stroke-width="1" />
+      <circle cx="13" cy="12" r="5" stroke="#FACC15" stroke-width="1.6" fill="none" />
+      <line x1="8" y1="19" x2="18" y2="19" stroke="#FACC15" stroke-width="1.6" stroke-linecap="round" />
+    </g>
+    <text x="50" y="60" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="bold">CodeChef</text>
+    <text x="16" y="85" fill="#94A3B8" font-family="monospace" font-size="11">Practice &amp; contests</text>
+    <text x="16" y="102" fill="#475569" font-family="monospace" font-size="10">status: queued</text>
+  </g>
+
+  
+  
+  <g transform="translate(24, 180)">
+    <rect width="218" height="114" rx="8" fill="#0C121D" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#22C55E" />
+    <text x="16" y="23" fill="#64748B" font-family="monospace" font-size="11">05 // HR</text>
+    <rect x="148" y="12" width="56" height="18" rx="4" fill="#052E16" stroke="#22C55E" stroke-width="0.8" />
+    <text x="176" y="24" text-anchor="middle" fill="#4ADE80" font-family="monospace" font-size="9" font-weight="bold">SOON</text>
+    
+    <g transform="translate(16, 42)">
+      <rect width="26" height="26" rx="6" fill="#0A2414" stroke="#22C55E" stroke-width="1" />
+      <text x="13" y="18" text-anchor="middle" fill="#4ADE80" font-family="monospace" font-size="13" font-weight="bold">H</text>
+    </g>
+    <text x="50" y="60" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="bold">HackerRank</text>
+    <text x="16" y="85" fill="#94A3B8" font-family="monospace" font-size="11">Skill &amp; logic tracks</text>
+    <text x="16" y="102" fill="#475569" font-family="monospace" font-size="10">status: queued</text>
+  </g>
+
+  
+  <g transform="translate(254, 180)">
+    <rect width="218" height="114" rx="8" fill="#0C121D" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#6366F1" />
+    <text x="16" y="23" fill="#64748B" font-family="monospace" font-size="11">06 // HE</text>
+    <rect x="148" y="12" width="56" height="18" rx="4" fill="#1E1B4B" stroke="#6366F1" stroke-width="0.8" />
+    <text x="176" y="24" text-anchor="middle" fill="#818CF8" font-family="monospace" font-size="9" font-weight="bold">SOON</text>
+    
+    <g transform="translate(16, 42)">
+      <rect width="26" height="26" rx="6" fill="#141333" stroke="#6366F1" stroke-width="1" />
+      <text x="13" y="18" text-anchor="middle" fill="#818CF8" font-family="monospace" font-size="13" font-weight="bold">h</text>
+    </g>
+    <text x="50" y="60" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="bold">HackerEarth</text>
+    <text x="16" y="85" fill="#94A3B8" font-family="monospace" font-size="11">Coding sprints &amp; tasks</text>
+    <text x="16" y="102" fill="#475569" font-family="monospace" font-size="10">status: queued</text>
+  </g>
+
+  
+  <g transform="translate(484, 180)">
+    <rect width="218" height="114" rx="8" fill="#0C121D" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#2563EB" />
+    <text x="16" y="23" fill="#64748B" font-family="monospace" font-size="11">07 // CS</text>
+    <rect x="148" y="12" width="56" height="18" rx="4" fill="#172554" stroke="#2563EB" stroke-width="0.8" />
+    <text x="176" y="24" text-anchor="middle" fill="#60A5FA" font-family="monospace" font-size="9" font-weight="bold">SOON</text>
+    
+    <g transform="translate(16, 42)">
+      <rect width="26" height="26" rx="6" fill="#0D1936" stroke="#2563EB" stroke-width="1" />
+      <polygon points="13,6 20,13 13,20 6,13" stroke="#60A5FA" stroke-width="1.6" fill="none" />
+    </g>
+    <text x="50" y="60" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="bold">CodeSignal</text>
+    <text x="16" y="85" fill="#94A3B8" font-family="monospace" font-size="11">Arcade &amp; assessments</text>
+    <text x="16" y="102" fill="#475569" font-family="monospace" font-size="10">status: queued</text>
+  </g>
+
+  
+  <g transform="translate(714, 180)">
+    <rect width="222" height="114" rx="8" fill="#0C121D" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#EF4444" />
+    <text x="16" y="23" fill="#64748B" font-family="monospace" font-size="11">08 // CW</text>
+    <rect x="152" y="12" width="56" height="18" rx="4" fill="#450A0A" stroke="#EF4444" stroke-width="0.8" />
+    <text x="180" y="24" text-anchor="middle" fill="#F87171" font-family="monospace" font-size="9" font-weight="bold">SOON</text>
+    
+    <g transform="translate(16, 42)">
+      <rect width="26" height="26" rx="6" fill="#290D0D" stroke="#EF4444" stroke-width="1" />
+      <circle cx="13" cy="13" r="6" stroke="#F87171" stroke-width="1.8" stroke-dasharray="3 2" fill="none" />
+    </g>
+    <text x="50" y="60" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="bold">Codewars</text>
+    <text x="16" y="85" fill="#94A3B8" font-family="monospace" font-size="11">Kata &amp; syntax drills</text>
+    <text x="16" y="102" fill="#475569" font-family="monospace" font-size="10">status: queued</text>
+  </g>
+
+  
+  
+  <g transform="translate(24, 308)">
+    <rect width="218" height="114" rx="8" fill="#0C121D" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#F59E0B" />
+    <text x="16" y="23" fill="#64748B" font-family="monospace" font-size="11">09 // CG</text>
+    <rect x="148" y="12" width="56" height="18" rx="4" fill="#451A03" stroke="#F59E0B" stroke-width="0.8" />
+    <text x="176" y="24" text-anchor="middle" fill="#FBBF24" font-family="monospace" font-size="9" font-weight="bold">SOON</text>
+    
+    <g transform="translate(16, 42)">
+      <rect width="26" height="26" rx="6" fill="#261A08" stroke="#F59E0B" stroke-width="1" />
+      <polygon points="10,8 20,13 10,18" fill="#FBBF24" />
+    </g>
+    <text x="50" y="60" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="bold">CodinGame</text>
+    <text x="16" y="85" fill="#94A3B8" font-family="monospace" font-size="11">Puzzles &amp; bot logic</text>
+    <text x="16" y="102" fill="#475569" font-family="monospace" font-size="10">status: queued</text>
+  </g>
+
+  
+  <g transform="translate(254, 308)">
+    <rect width="218" height="114" rx="8" fill="#0C121D" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#06B6D4" />
+    <text x="16" y="23" fill="#64748B" font-family="monospace" font-size="11">10 // EX</text>
+    <rect x="148" y="12" width="56" height="18" rx="4" fill="#083344" stroke="#06B6D4" stroke-width="0.8" />
+    <text x="176" y="24" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="9" font-weight="bold">SOON</text>
+    
+    <g transform="translate(16, 42)">
+      <rect width="26" height="26" rx="6" fill="#09232E" stroke="#06B6D4" stroke-width="1" />
+      <text x="13" y="18" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="12" font-weight="bold">{}</text>
+    </g>
+    <text x="50" y="60" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="bold">Exercism</text>
+    <text x="16" y="85" fill="#94A3B8" font-family="monospace" font-size="11">Language tracks &amp; craft</text>
+    <text x="16" y="102" fill="#475569" font-family="monospace" font-size="10">status: queued</text>
+  </g>
+
+  
+  <g transform="translate(484, 308)">
+    <rect width="218" height="114" rx="8" fill="#0C121D" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#38BDF8" />
+    <text x="16" y="23" fill="#64748B" font-family="monospace" font-size="11">11 // KG</text>
+    <rect x="148" y="12" width="56" height="18" rx="4" fill="#0C4A6E" stroke="#38BDF8" stroke-width="0.8" />
+    <text x="176" y="24" text-anchor="middle" fill="#7DD3FC" font-family="monospace" font-size="9" font-weight="bold">SOON</text>
+    
+    <g transform="translate(16, 42)">
+      <rect width="26" height="26" rx="6" fill="#0C2333" stroke="#38BDF8" stroke-width="1" />
+      <text x="13" y="18" text-anchor="middle" fill="#7DD3FC" font-family="monospace" font-size="13" font-weight="bold">K</text>
+    </g>
+    <text x="50" y="60" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="bold">Kaggle</text>
+    <text x="16" y="85" fill="#94A3B8" font-family="monospace" font-size="11">Datasets &amp; notebooks</text>
+    <text x="16" y="102" fill="#475569" font-family="monospace" font-size="10">status: queued</text>
+  </g>
+
+  
+  <g transform="translate(714, 308)">
+    <rect width="222" height="114" rx="8" fill="#0C121D" stroke="#1E293B" stroke-width="1.2" />
+    <rect x="0" y="0" width="4" height="114" rx="2" fill="#10B981" />
+    <text x="16" y="23" fill="#64748B" font-family="monospace" font-size="11">12 // GFG</text>
+    <rect x="152" y="12" width="56" height="18" rx="4" fill="#064E3B" stroke="#10B981" stroke-width="0.8" />
+    <text x="180" y="24" text-anchor="middle" fill="#34D399" font-family="monospace" font-size="9" font-weight="bold">SOON</text>
+    
+    <g transform="translate(16, 42)">
+      <rect width="26" height="26" rx="6" fill="#09241B" stroke="#10B981" stroke-width="1" />
+      <text x="13" y="17" text-anchor="middle" fill="#34D399" font-family="monospace" font-size="10" font-weight="bold">GfG</text>
+    </g>
+    <text x="50" y="60" fill="#F8FAFC" font-family="monospace" font-size="15" font-weight="bold">GeeksforGeeks</text>
+    <text x="16" y="85" fill="#94A3B8" font-family="monospace" font-size="11">CS core &amp; practice</text>
+    <text x="16" y="102" fill="#475569" font-family="monospace" font-size="10">status: queued</text>
+  </g>
+</svg>
