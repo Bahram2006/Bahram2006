@@ -51,9 +51,9 @@
   <summary><b>Çalıştığım ekipmanlar</b></summary>
   <br>
 
-  <p align="center">
-    <img src="https://skillicons.dev/icons?i=js,ts,react,rn,vue,nodejs,rust,cs&perline=4&theme=dark" alt="Tech Icons" />
-  </p>
+  <div align="center">
+    <img src="./stack.svg" alt="Çalıştığım ekipmanlar" width="100%" />
+  </div>
 
 </details>
 
