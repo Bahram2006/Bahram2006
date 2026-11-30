@@ -52,21 +52,8 @@
   <br>
 
   <p align="center">
-    <img src="https://skillicons.dev/icons?i=js,ts,react,vue,nodejs,rust,cs&perline=7&theme=dark" alt="Core Stack Icons" />
+    <img src="https://skillicons.dev/icons?i=js,ts,react,rn,vue,nodejs,rust,cs&perline=4&theme=dark" alt="Tech Icons" />
   </p>
-
-  <br>
-
-  | Katman / Alan | Teknolojiler | Kullanım Odak Noktası |
-  | :--- | :--- | :--- |
-  | **Languages** | `JavaScript` · `TypeScript` · `Rust` · `C#` | Tip güvenli uygulama geliştirme, sistem/performans ve araç geliştirme |
-  | **Web & Frontend** | `React` · `Vue.js` · `JavaScript` · `TypeScript` | Modern arayüzler, bileşen mimarisi ve akıcı kullanıcı deneyimi |
-  | **Mobile** | `React Native` | Çapraz platform mobil uygulamalar ve offline-first çalışma mantığı |
-  | **Backend & Systems** | `Node.js` · `Rust` · `C#` | API servisleri, sunucu mantığı ve düşük seviyeli/sistem odaklı deneyimler |
-
-  <br>
-
-  > **Çalışma Yaklaşımı:** Güncel üretim işlerinde **JavaScript / TypeScript**, **React**, **React Native** ve **Node.js** ağırlıklı ilerlerken; **Vue.js**, **Rust** ve **C#** ile farklı mimarileri, sistem mantığını ve prototipleri aktif olarak keşfediyorum.
 
 </details>
 
