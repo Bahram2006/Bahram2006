@@ -1,0 +1,47 @@
+<svg width="850" height="248" viewBox="0 0 850 248" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="850" height="248" rx="10" fill="#090D16" />
+  <rect x="1" y="1" width="848" height="246" rx="9" stroke="#1E293B" stroke-width="1.5" />
+
+  
+  <text x="28" y="34" fill="#22D3EE" font-family="monospace" font-size="14" font-weight="bold">ENGINEERING ACTIVITY &amp; STACK TELEMETRY</text>
+  <text x="822" y="34" text-anchor="end" fill="#64748B" font-family="monospace" font-size="12">REAL-WORLD WORKFLOW · JS / TS / MOBILE</text>
+  <line x1="28" y1="48" x2="822" y2="48" stroke="#1E293B" stroke-width="1" />
+
+  
+  <text x="28" y="76" fill="#94A3B8" font-family="monospace" font-size="12" font-weight="bold">DAILY ENGINEERING FOCUS</text>
+
+  <text x="28" y="103" fill="#E2E8F0" font-family="monospace" font-size="13">TypeScript &amp; React</text>
+  <rect x="225" y="91" width="170" height="10" rx="5" fill="#1E293B" />
+  <rect x="225" y="91" width="150" height="10" rx="5" fill="#22D3EE" />
+
+  <text x="28" y="130" fill="#E2E8F0" font-family="monospace" font-size="13">React Native &amp; Expo</text>
+  <rect x="225" y="118" width="170" height="10" rx="5" fill="#1E293B" />
+  <rect x="225" y="118" width="136" height="10" rx="5" fill="#38BDF8" />
+
+  <text x="28" y="157" fill="#E2E8F0" font-family="monospace" font-size="13">Node.js &amp; Backend</text>
+  <rect x="225" y="145" width="170" height="10" rx="5" fill="#1E293B" />
+  <rect x="225" y="145" width="118" height="10" rx="5" fill="#10B981" />
+
+  <text x="28" y="184" fill="#E2E8F0" font-family="monospace" font-size="13">Linux &amp; Ops / Hardware</text>
+  <rect x="225" y="172" width="170" height="10" rx="5" fill="#1E293B" />
+  <rect x="225" y="172" width="105" height="10" rx="5" fill="#818CF8" />
+
+  
+  <line x1="425" y1="64" x2="425" y2="208" stroke="#1E293B" stroke-width="1" />
+
+  
+  <text x="453" y="76" fill="#94A3B8" font-family="monospace" font-size="12" font-weight="bold">HOW I DELIVER</text>
+
+  <rect x="453" y="90" width="369" height="52" rx="6" fill="#0F172A" stroke="#1E293B" />
+  <text x="467" y="110" fill="#22D3EE" font-family="monospace" font-size="12" font-weight="bold">OPEN-SOURCE &amp; COMMUNITY PRs</text>
+  <text x="467" y="128" fill="#94A3B8" font-family="monospace" font-size="11">Bug fixes, UI/mobile polish &amp; reusable TypeScript modules</text>
+
+  <rect x="453" y="150" width="369" height="52" rx="6" fill="#0F172A" stroke="#1E293B" />
+  <text x="467" y="170" fill="#10B981" font-family="monospace" font-size="12" font-weight="bold">RESILIENT &amp; PRACTICAL SYSTEMS</text>
+  <text x="467" y="188" fill="#94A3B8" font-family="monospace" font-size="11">Offline-friendly apps, clear git history &amp; async remote flow</text>
+
+  
+  <line x1="28" y1="220" x2="822" y2="220" stroke="#1E293B" stroke-width="1" />
+  <text x="28" y="237" fill="#64748B" font-family="monospace" font-size="11">MODE: CONSISTENT ITERATION OVER HYPE</text>
+  <text x="822" y="237" text-anchor="end" fill="#64748B" font-family="monospace" font-size="11">GITHUB.COM/BAHRAM2006</text>
+</svg>
