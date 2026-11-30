@@ -25,7 +25,25 @@
 </details>
 
 <details>
-  <summary>GitHub Stats</summary>
+  <summary><b>GitHub Stats</b></summary>
+  <br>
+
+  <div align="center">
+    <img src="./stats.svg" alt="Bahram Myradow Engineering Activity & Stack Telemetry" width="100%" />
+  </div>
+
+  <br>
+
+  <p align="center">
+    <img src="https://github-readme-stats.vercel.app/api?username=Bahram2006&show_icons=true&theme=tokyonight&hide_border=true&bg_color=090D16&title_color=22D3EE&icon_color=38BDF8" height="160" alt="GitHub Stats" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bahram2006&layout=compact&theme=tokyonight&hide_border=true&bg_color=090D16&title_color=22D3EE" height="160" alt="Top Languages" />
+  </p>
+
+  <br>
+
+  * **Consistent Shipped Code:** Regular commits across TypeScript, React, React Native/Expo, and backend/tooling repositories.
+  * **Real-World Context:** Balancing day-to-day technical & server/hardware operations with focused evening & weekend open-source and product work.
+  * **Verifiable Proof:** Pinned repositories, commit history, and pull requests speak louder than inflated badges.
 
 </details>
 
