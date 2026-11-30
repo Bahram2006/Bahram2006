@@ -1,0 +1,17 @@
+<svg width="850" height="165" viewBox="0 0 850 165" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="850" height="165" rx="8" fill="#090D16" />
+  <rect x="1" y="1" width="848" height="163" rx="7" stroke="#1E293B" stroke-width="1.5" />
+
+  <g opacity="0.14" fill="#22D3EE" font-family="monospace" font-size="11">
+    <text x="20" y="25">01000010 01000001 01001000 01010010 01000001 01001101 // ROOT_ACCESS_GRANTED // 127.0.0.1:8080</text>
+    <text x="20" y="45">const system = await buildOfflineFirst({ resilience: true, limits: "bypassed" });</text>
+    <text x="20" y="128">ssh bahram@production-node -p 2222 :: status=ACTIVE :: latency=0ms :: mode=STEALTH</text>
+    <text x="20" y="148">01010011 01011001 01010011 01010100 01000101 01001101 01010011 // OPEN_SOURCE_BUILDER</text>
+  </g>
+
+  <text x="24" y="30" fill="#64748B" font-family="monospace" font-size="12" font-weight="bold">[ SYSTEM // READY ]</text>
+  <text x="690" y="30" fill="#64748B" font-family="monospace" font-size="12" font-weight="bold">PEEK UNDER THE HOOD</text>
+
+  <text x="425" y="88" text-anchor="middle" fill="#22D3EE" font-family="monospace" font-size="38" font-weight="bold" letter-spacing="3">BAHRAM MYRADOW</text>
+  <text x="425" y="116" text-anchor="middle" fill="#94A3B8" font-family="monospace" font-size="14">&gt; full-stack js/ts · react native &amp; ios · offline-first builder _</text>
+</svg>
