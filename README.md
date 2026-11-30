@@ -3,19 +3,19 @@
   <br>
 
   <div align="center">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=22&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&height=52&lines=Full-Stack+JS%2FTS+Engineer+%7C+21+y.o.+Builder;React+Native+%26+iOS+Developer+%7C+Open-Source;Offline-First+Apps+%26+Global+Remote+Ready" alt="Typing Banner" />
+    <img src="https://capsule-render.vercel.app/api?type=rect&color=0:090d16,50:0f172a,100:111827&height=115&section=header&text=%5B%20BAHRA%20//%20SYSTEMS%20%26%20CODE%20%5D&fontSize=26&fontColor=22d3ee&fontAlignY=42&desc=building%20resilient%20apps%20%C2%B7%20finding%20clean%20ways%20around%20limits&descAlignY=70&descSize=13&stroke=22d3ee&strokeWidth=2" width="100%" />
   </div>
 
   <br>
 
-  ### Hi, I'm **Bahram Myradow**
+  ### **Bahram Myradow** — Full-Stack JS/TS & Mobile Builder
 
-  I am a **21-year-old Full-Stack JavaScript/TypeScript Engineer**, **React Native & iOS Developer**, and **Open-Source Contributor** based in Turkmenistan. I focus on turning practical ideas into reliable, fast, and maintainable software.
+  I don't just write code to make screens look good — I like **peeking under the hood**, understanding how things actually work, and building software that holds up when connections drop or walls go up.
 
-  * **Full-Stack & Mobile Engineering:** Building end-to-end web apps and cross-platform mobile experiences (React Native / Expo, iOS) with clean TypeScript architecture.
-  * **Offline-First & Practical Systems:** Designing resilient apps and local-first workflows that stay usable without heavy network dependencies or restrictions.
-  * **Open-Source & Continuous Growth:** Actively contributing to open-source repositories, sharpening code quality through real pull requests, and preparing for remote engineering teams worldwide.
-  * **Hands-On Technical Versatility:** Combining software development with real-world server administration and computer/printer hardware troubleshooting.
+  * **Builder & Tinkerer:** Full-stack JavaScript/TypeScript engineer and React Native/iOS developer turning raw ideas into working products.
+  * **Resilient by Design:** Focused on offline-first and frictionless apps that keep working smoothly in tough network conditions.
+  * **Open-Source Mindset:** Learning by reading real codebases, shipping pull requests, and collaborating across borders.
+  * **Hardware to Cloud:** Comfortable jumping from TypeScript/React and Linux servers straight into computer & printer hardware fixes.
 
 </details>
 
