@@ -79,8 +79,3 @@
   </p>
 
 </details>
-
-<details>
-  <summary>GTA 6</summary>
-
-</details>
